@@ -1,0 +1,6 @@
+{
+  "name": "Clairefontaine Maquette",
+  "description": "An artistic and traditional French interactive maquette of the iconic Clairefontaine paper, stationery, and art brand, celebrating high-quality vellum paper and writing heritage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

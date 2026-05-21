@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&family=Alex+Brush&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-serif: "EB Garamond", serif;
+  --font-display: "Playfair Display", serif;
+  --font-calligraphy: "Alex Brush", cursive;
+  
+  /* Natural Tones Palette Map */
+  --color-claire-blue: #1E40AF;       /* French Accent Blue */
+  --color-claire-navy: #2C3E50;       /* Primary Steel Slate Blue-Gray */
+  --color-claire-cream: #FDFCF8;      /* Cream Ivory Screen Canvas */
+  --color-claire-rose: #F9F7F2;       /* Warm Clay Sand Background */
+  --color-claire-sage: #E5E1D8;       /* Silted / Clay Border Grey */
+  --color-claire-gold: #BDC3C7;       /* Muted Silver Label Grey */
+  --color-claire-accent-gold: #C3A165; /* Warm Wax/Seal Gold Icon highlight */
+  --color-claire-charcoal: #1A1A1A;    /* Solid Pitch Charcoal for Footers/Text */
+  --color-claire-muted: #5D6D7E;       /* Midtone Muted Blue-Gray Text */
+}
+
+/* Custom French Ruled (Seyès) background pattern */
+.bg-seyès {
+  background-color: #FDFCF8;
+  background-image: 
+    linear-gradient(rgba(119, 92, 148, 0.08) 1px, transparent 1px), /* auxiliary lines */
+    linear-gradient(90deg, rgba(220, 38, 38, 0.08) 1px, transparent 1px); /* margin line */
+  background-size: 100% 12px, 100px 100%;
+  background-position: 0 0, 80px 0;
+}
+
+/* Vellum fine paper touch adapted with Natural Tones clay border */
+.vellum-card {
+  background: radial-gradient(circle at 50% 50%, #ffffff 0%, #F9F7F2 100%);
+  border: 1px solid #E5E1D8;
+  box-shadow: 0 4px 20px rgba(229, 225, 216, 0.2), inset 0 0 16px rgba(195, 161, 101, 0.03);
+}
+
+.paper-grain {
+  position: relative;
+}
+.paper-grain::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  opacity: 0.025;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%32%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+.fountain-ink-shadow {
+  filter: drop-shadow(0 4px 6px rgba(30, 64, 175, 0.08));
+}
+
+
